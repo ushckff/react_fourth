@@ -1,0 +1,19 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  padding: 30px 41px;
+  background-color: white;
+  font-size: 24px;
+  box-shadow: 0px 2px 4px rgb(209, 209, 209);
+}
+
+.counties {
+  display: flex;
+  gap: 72px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 100px 84px 48px 84px;
+}
